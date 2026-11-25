@@ -161,3 +161,12 @@ css flexbox
 $$Day__17:
 
 
+###JAVASCRIPT.........
+$$Day__1:
+
+variables 
+datatypes
+objects
+
+$$Day __2:
+
