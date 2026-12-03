@@ -23,3 +23,11 @@ let r = null;
 
 console.log(x, y, z, c, q, r);
 console.log(typeof x, typeof y, typeof z, typeof c, typeof q, typeof r);
+ 
+let o ={
+    name : "harry",
+    "job role":5600
+}
+console.log(o);
+o.salary="10crores"
+console.log(o)
