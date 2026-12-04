@@ -162,6 +162,7 @@ $$Day__17:
 
 
 ###JAVASCRIPT.........
+
 $$Day__1:
 
 variables 
@@ -169,4 +170,23 @@ datatypes
 objects
 
 $$Day __2:
+if and if else
+
+$$Day __ 3:
+
+typecasting and swaping 
+
+$$Day __4:
+
+java loops basics 
+usecase of loops
+for while dowhile
+
+$$day --5:
+functions 
+how function works and implement in the main.
+$$ Day--06:
+exercise of variable and ifelse 
+$$ Day __07:
+exercise of the functions
 
