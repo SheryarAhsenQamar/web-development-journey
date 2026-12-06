@@ -7,7 +7,7 @@ function calculateSum(a, b) {
 
 // Main Program
 let num1 = 15;
-let num2 = 25;
+let num2 = 45;
 
 let result = calculateSum(num1, num2);
 
